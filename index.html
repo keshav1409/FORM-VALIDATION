@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form Validation</title>
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+<div class="container">
+    <h2>Register</h2>
+    <form onsubmit="return validation()">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username">
+        <p class="error" id="err-user"> </p>
+
+        <label>Email</label>
+        <input type="text" id="email" placeholder="Enter email">
+        <p class="error" id="err-email"> </p>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password">
+        <p class="error" id="err-pass"> </p>
+
+        <label>Confirm password</label>
+        <input type="password" id="confirmPassword" placeholder="Enter password again">
+        <p class="error" id="err-confirm"> </p>
+
+        <button onclick="display()" type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
